@@ -5,6 +5,11 @@ http://www.vim.org/scripts/script.php?script_id=1658
 进入vim后 :NERDTree开启
 
 如何使用
+* 在终端界面，输入vim
+* 输入  :NERDTree ，回车
+
+
+
 1. 在终端界面，输入vim
 2. 输入  :NERDTree ，回车
 3. 进入当前目录的树形界面，通过h，j键或者小键盘上下键，能移动选中的目录或文件
